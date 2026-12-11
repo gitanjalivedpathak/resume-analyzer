@@ -1,0 +1,15 @@
+Job Title: Machine Learning Engineer
+Location: Bengaluru, India
+
+Responsibilities:
+- Train and deploy deep learning models to production
+- Build ML pipelines and APIs using FastAPI
+- Monitor model performance and retrain when needed
+- Containerize applications with Docker and deploy on AWS
+
+Requirements:
+- Master's or Bachelor's degree in Computer Science or AI
+- 3+ years of experience in machine learning
+- Strong in Python, PyTorch or TensorFlow
+- Experience with Docker, AWS and MLOps practices
+- Knowledge of computer vision or NLP

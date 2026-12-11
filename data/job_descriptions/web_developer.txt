@@ -1,0 +1,15 @@
+Job Title: Frontend Web Developer
+Location: Mumbai, India
+
+Responsibilities:
+- Build responsive web applications with React
+- Collaborate with designers and backend engineers
+- Optimize applications for speed and scalability
+- Integrate REST APIs
+
+Requirements:
+- Degree in Computer Science or Information Technology
+- 1-3 years of frontend experience
+- Proficiency in JavaScript, HTML, CSS and React
+- Familiarity with Node.js, Git and Tailwind CSS
+- Knowledge of TypeScript is a plus

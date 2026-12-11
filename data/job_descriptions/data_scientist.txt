@@ -1,0 +1,18 @@
+Job Title: Data Scientist
+Location: Pune, India
+
+About the role:
+We are looking for a Data Scientist to build machine learning models and generate insights from large datasets.
+
+Responsibilities:
+- Build, evaluate and deploy machine learning models
+- Clean and analyze data using Python, Pandas and SQL
+- Work on NLP problems such as text classification and entity extraction
+- Create dashboards and communicate findings to stakeholders
+
+Requirements:
+- Bachelor's or Master's degree in Computer Science, Statistics or related field
+- 1-3 years of experience in data science
+- Strong skills in Python, Scikit-Learn, Pandas, NumPy and SQL
+- Experience with spaCy or NLP libraries is a plus
+- Knowledge of Tableau or Power BI preferred

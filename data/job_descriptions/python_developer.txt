@@ -1,0 +1,14 @@
+Job Title: Python Backend Developer
+Location: Remote (India)
+
+Responsibilities:
+- Develop backend services and REST APIs using Django or Flask
+- Design and optimize PostgreSQL databases
+- Write unit tests and maintain CI pipelines
+- Deploy applications using Docker
+
+Requirements:
+- Bachelor's degree in Computer Science
+- 2+ years of experience in Python development
+- Hands-on with Django, Flask, PostgreSQL and Redis
+- Good knowledge of Git and Linux

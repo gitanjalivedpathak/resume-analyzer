@@ -1,0 +1,15 @@
+Job Title: Data Analyst
+Location: Nagpur, India
+
+Responsibilities:
+- Collect and analyze business data
+- Build dashboards in Power BI
+- Write SQL queries for reporting
+- Present insights to management
+
+Requirements:
+- Bachelor's degree in Statistics, Mathematics or Computer Science
+- 0-2 years of experience
+- Strong in Excel, SQL and Power BI
+- Basic knowledge of Python and Pandas
+- Good communication skills
