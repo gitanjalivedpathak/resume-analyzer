@@ -1,0 +1,143 @@
+skill,category,synonyms
+Python,Programming,py|python3
+Java,Programming,core java
+JavaScript,Programming,js|ecmascript|vanilla javascript
+TypeScript,Programming,ts
+C++,Programming,cpp
+C#,Programming,csharp
+R Programming,Programming,r language|rstudio
+Go,Programming,golang
+PHP,Programming,
+Kotlin,Programming,
+Swift,Programming,
+Scala,Programming,
+MATLAB,Programming,
+Bash,Programming,shell scripting|shell script
+SQL,Databases,structured query language
+MySQL,Databases,
+PostgreSQL,Databases,postgres|psql
+MongoDB,Databases,mongo
+SQLite,Databases,
+Redis,Databases,
+NoSQL,Databases,
+Oracle,Databases,oracle db
+Elasticsearch,Databases,elastic search
+Pandas,Data Science,
+NumPy,Data Science,numpy
+SciPy,Data Science,
+Scikit-Learn,Data Science,sklearn|scikit learn|scikitlearn
+Machine Learning,Data Science,ml
+Deep Learning,Data Science,dl
+Natural Language Processing,Data Science,nlp
+Computer Vision,Data Science,cv|image processing
+Data Analysis,Data Science,data analytics|data analyst
+Data Mining,Data Science,
+Data Cleaning,Data Science,data cleansing|data wrangling|data preprocessing
+Feature Engineering,Data Science,
+Statistics,Data Science,statistical analysis|statistical modeling
+Predictive Modeling,Data Science,predictive modelling|predictive analytics
+Time Series,Data Science,time series forecasting|forecasting
+Regression,Data Science,linear regression|logistic regression
+Classification,Data Science,
+Clustering,Data Science,k-means|kmeans
+Recommendation Systems,Data Science,recommender systems|recommendation engine
+A/B Testing,Data Science,ab testing|hypothesis testing
+Text Classification,Data Science,
+Sentiment Analysis,Data Science,
+Named Entity Recognition,Data Science,ner
+Topic Modeling,Data Science,lda
+TF-IDF,Data Science,tfidf|tf idf
+Word Embeddings,Data Science,word2vec|glove
+Transformers,Data Science,bert|roberta|huggingface|hugging face
+Large Language Models,Data Science,llm|llms|gpt|generative ai|genai
+TensorFlow,Deep Learning,tensorflow
+Keras,Deep Learning,
+PyTorch,Deep Learning,torch
+Neural Networks,Deep Learning,ann|neural network
+CNN,Deep Learning,convolutional neural network|convolutional neural networks
+RNN,Deep Learning,recurrent neural network|lstm
+OpenCV,Deep Learning,
+XGBoost,Machine Learning,xgb
+LightGBM,Machine Learning,
+Random Forest,Machine Learning,
+Decision Trees,Machine Learning,decision tree
+SVM,Machine Learning,support vector machine
+spaCy,NLP Tools,
+NLTK,NLP Tools,
+Gensim,NLP Tools,
+Matplotlib,Visualization,
+Seaborn,Visualization,
+Plotly,Visualization,
+Tableau,Visualization,
+Power BI,Visualization,powerbi
+Data Visualization,Visualization,data visualisation|dashboards|dashboarding
+Excel,Tools,microsoft excel|ms excel|advanced excel
+Google Sheets,Tools,
+Looker,Visualization,looker studio|data studio
+Jupyter,Tools,jupyter notebook|jupyter notebooks|google colab|colab
+Git,Tools,
+GitHub,Tools,
+GitLab,Tools,
+Jira,Tools,
+Postman,Tools,
+VS Code,Tools,visual studio code
+Linux,Tools,ubuntu|unix
+HTML,Web,html5
+CSS,Web,css3
+React,Web,react.js|reactjs
+Angular,Web,angularjs
+Vue.js,Web,vue|vuejs
+Next.js,Web,nextjs
+Node.js,Web,nodejs|node
+Express,Web,express.js|expressjs
+Django,Web,
+Flask,Web,
+FastAPI,Web,fast api
+Spring Boot,Web,springboot|spring
+Bootstrap,Web,
+Tailwind CSS,Web,tailwind
+jQuery,Web,
+REST API,Web,restful api|rest apis|restful apis|rest
+GraphQL,Web,
+JWT,Web,json web token
+WebSockets,Web,socket.io|websocket
+Streamlit,Web,
+Flutter,Mobile,
+React Native,Mobile,
+Android,Mobile,android development
+AWS,Cloud,amazon web services|ec2|s3|lambda
+Azure,Cloud,microsoft azure
+Google Cloud,Cloud,gcp|google cloud platform
+Docker,DevOps,containerization|containers
+Kubernetes,DevOps,k8s|eks
+Jenkins,DevOps,
+CI/CD,DevOps,cicd|ci cd|continuous integration|continuous deployment
+Terraform,DevOps,
+Ansible,DevOps,
+DevOps,DevOps,
+MLOps,DevOps,
+Apache Spark,Big Data,spark|pyspark
+Hadoop,Big Data,
+Kafka,Big Data,apache kafka
+Airflow,Big Data,apache airflow
+Hive,Big Data,
+ETL,Big Data,etl pipelines|data pipelines|data pipeline
+Snowflake,Big Data,
+Data Warehousing,Big Data,data warehouse
+Big Data,Big Data,
+Microservices,Architecture,microservice
+System Design,Architecture,
+OOP,Architecture,object oriented programming|object-oriented programming
+Data Structures,Architecture,data structures and algorithms|dsa|algorithms
+Agile,Methodology,scrum|kanban
+Unit Testing,Methodology,pytest|unittest|junit
+API Development,Methodology,api design|api integration
+Web Scraping,Methodology,beautifulsoup|scrapy|selenium
+Tesseract,OCR,pytesseract|ocr
+Communication,Soft Skills,communication skills|presentation skills
+Teamwork,Soft Skills,collaboration|team player
+Leadership,Soft Skills,team lead|team leadership
+Problem Solving,Soft Skills,analytical thinking|critical thinking
+Project Management,Soft Skills,
+Time Management,Soft Skills,
+Mentoring,Soft Skills,mentored|mentorship
