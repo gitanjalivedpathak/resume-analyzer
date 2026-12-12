@@ -18,6 +18,7 @@ def clean_text(text):
     """
     if not text:
         return ""
+    text = re.sub(r"\(cid:\d+\)", "-", text)
     text = unicodedata.normalize("NFKC", text)
     for old, new in REPLACEMENTS.items():
         text = text.replace(old, new)

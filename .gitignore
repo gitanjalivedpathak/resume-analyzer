@@ -5,3 +5,4 @@ __pycache__/
 data/resumes/
 data/extracted_text/
 data/contact_output.csv
+data/parsed/
