@@ -1,0 +1,15 @@
+job,method,P@3,MRR,nDCG@3
+data_analyst,keyword_only,1.0,1.0,1.0
+data_analyst,fit_score_tfidf,1.0,1.0,1.0
+data_engineer,keyword_only,0.6666666666666666,1.0,0.878961873034099
+data_engineer,fit_score_tfidf,1.0,1.0,1.0
+data_scientist,keyword_only,0.6666666666666666,1.0,0.9072836011519267
+data_scientist,fit_score_tfidf,1.0,1.0,1.0
+devops_engineer,keyword_only,1.0,1.0,1.0
+devops_engineer,fit_score_tfidf,0.6666666666666666,1.0,0.878961873034099
+ml_engineer,keyword_only,1.0,1.0,1.0
+ml_engineer,fit_score_tfidf,1.0,1.0,1.0
+python_developer,keyword_only,1.0,1.0,1.0
+python_developer,fit_score_tfidf,0.6666666666666666,1.0,0.9072836011519267
+web_developer,keyword_only,1.0,1.0,1.0
+web_developer,fit_score_tfidf,1.0,1.0,1.0

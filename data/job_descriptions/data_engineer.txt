@@ -1,0 +1,15 @@
+Job Title: Data Engineer
+Location: Mumbai, India
+
+Responsibilities:
+- Design and build ETL pipelines for large datasets
+- Work with Apache Spark, Kafka and Airflow
+- Maintain the data warehouse on Snowflake
+- Write efficient SQL and Python code
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- 2+ years of experience in data engineering
+- Strong in Python, SQL, Apache Spark and Airflow
+- Experience with AWS and Docker
+- Knowledge of Kafka is a plus

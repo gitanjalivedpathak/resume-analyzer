@@ -1,0 +1,29 @@
+job,file,relevance,reason
+data_analyst,sneha_kulkarni_data_analyst.pdf,2,Excel + SQL + Power BI + Pandas; fresher level matches 0-2 yrs
+data_analyst,meera_joshi_long_degree.docx,2,SQL + Excel + Power BI + Tableau + Python; 2.2 yrs
+data_analyst,divya_menon_resume_title.pdf,2,SQL + Excel + Pandas + stats; 2.3 yrs; no Power BI
+data_analyst,kavita_nair_data_scientist.docx,1,Has SQL/Power BI/Python but is a data scientist (overqualified)
+data_analyst,rahul_sharma_data_scientist.pdf,1,SQL + Tableau + Pandas but no Excel/Power BI
+data_scientist,kavita_nair_data_scientist.docx,2,Python/sklearn/Pandas/SQL/NLP/spaCy/Power BI; 4.5 yrs
+data_scientist,rahul_sharma_data_scientist.pdf,2,All required skills + spaCy + Tableau; slightly under years
+data_scientist,divya_menon_resume_title.pdf,1,Python/Pandas/NumPy/SQL/stats; no sklearn or NLP
+data_scientist,pooja_singh_table_layout.docx,1,ML + NLP + Python + SQL but deep-learning focused; no Pandas
+data_scientist,omkar_patil_phd_researcher.pdf,1,Strong NLP/ML but research profile; no SQL/Pandas
+data_scientist,neha_gupta_fresher_ai.pdf,1,sklearn + Pandas + NumPy + NLP but fresher and no SQL
+data_scientist,amit_deshmukh_ml_engineer.pdf,1,Strong ML but engineering profile
+ml_engineer,amit_deshmukh_ml_engineer.pdf,2,PyTorch/TensorFlow/Docker/AWS/FastAPI/MLOps; 6 yrs
+ml_engineer,pooja_singh_table_layout.docx,2,TensorFlow/Keras/CV/NLP/AWS; 4 yrs
+ml_engineer,omkar_patil_phd_researcher.pdf,1,Deep learning/NLP expert but no Docker/AWS/MLOps
+ml_engineer,kavita_nair_data_scientist.docx,1,ML + NLP but no deep learning or deployment skills
+python_developer,vikram_joshi_python_developer.pdf,2,Django/Flask/PostgreSQL/Redis/Docker/Git/Linux
+python_developer,farhan_ali_labelled_contact.pdf,2,Django/PostgreSQL/Redis/Docker; 3 yrs; no Linux listed
+python_developer,ananya_iyer_two_column.pdf,1,Flask + Docker + Git but only 0.5 yrs; no Django/PostgreSQL
+web_developer,priya_patil_web_developer.pdf,2,JavaScript/React/HTML/CSS/Node/Tailwind/Git
+web_developer,arjun_reddy_fullstack.docx,2,JavaScript/TypeScript/React/Node/HTML/CSS/Git
+web_developer,ananya_iyer_two_column.pdf,1,HTML + CSS but backend profile; no React
+devops_engineer,rohan_mehta_devops.docx,2,Linux/Docker/Kubernetes/AWS/Jenkins/Terraform/Git/Bash
+devops_engineer,siddharth_rao_caps_headings.pdf,1,Jenkins + CI/CD + Linux + Git; no Docker/Kubernetes/AWS
+devops_engineer,rajesh_kumar_senior_overlap.pdf,1,Docker/Kubernetes/AWS but a Java backend profile
+data_engineer,tanvi_shah_data_engineer.pdf,2,Spark/Kafka/Airflow/Snowflake/ETL/Python/SQL/AWS/Docker
+data_engineer,farhan_ali_labelled_contact.pdf,1,Python/Kafka/AWS/Docker/PostgreSQL; no Spark/Airflow
+data_engineer,rajesh_kumar_senior_overlap.pdf,1,Kafka/AWS/Docker/PostgreSQL; no Spark/Airflow/Python

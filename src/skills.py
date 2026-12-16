@@ -44,6 +44,9 @@ def _get_matchers():
 def _remove_links(text):
     """Remove emails and profile links, so 'github.com/rahul' is not counted as the GitHub skill."""
     text = re.sub(r"\S+@\S+", " ", text)
+    # a label followed by its link:  'GitHub: https://github.com/rahul'  -> removed completely
+    text = re.sub(r"\b(?:github|gitlab|linkedin)\s*[:\-]\s*(?:https?://)?(?:www\.)?(?:github|linkedin|gitlab)\.com/\S*",
+                  " ", text, flags=re.I)
     text = re.sub(r"(?:https?://)?(?:www\.)?(?:github|linkedin|gitlab)\.com/\S*", " ", text, flags=re.I)
     return text.replace("\n", " ")
 

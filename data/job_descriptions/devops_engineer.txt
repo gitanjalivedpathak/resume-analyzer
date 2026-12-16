@@ -1,0 +1,15 @@
+Job Title: DevOps Engineer
+Location: Ahmedabad, India
+
+Responsibilities:
+- Build and maintain CI/CD pipelines using Jenkins
+- Manage Kubernetes clusters and Docker containers on AWS
+- Automate infrastructure with Terraform and Ansible
+- Monitor systems and respond to incidents
+
+Requirements:
+- Bachelor's degree in Computer Science or Engineering
+- 2+ years of experience in DevOps
+- Strong in Linux, Docker, Kubernetes, AWS and Git
+- Scripting in Bash or Python
+- Knowledge of Terraform is a plus

@@ -1,0 +1,3 @@
+method,P@3,MRR,nDCG@3,top1_strong_%
+fit_score_tfidf,0.905,1.0,0.969,100.0
+keyword_only,0.905,1.0,0.969,100.0

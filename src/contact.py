@@ -3,7 +3,7 @@ import re
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
 LINKEDIN_RE = re.compile(r"(?:https?://)?(?:www\.)?linkedin\.com/(?:in|pub)/[A-Za-z0-9\-_%]+/?", re.I)
 GITHUB_RE = re.compile(r"(?:https?://)?(?:www\.)?github\.com/[A-Za-z0-9\-_]+/?", re.I)
-PHONE_CANDIDATE_RE = re.compile(r"(?<![\w])(\+?\(?\d[\d\s\-().]{8,17}\d)(?![\w])")
+PHONE_CANDIDATE_RE = re.compile(r"(?<![\w])([+(]{0,2}\d[\d\s\-().]{8,17}\d)(?![\w])")
 
 
 def extract_email(text):
